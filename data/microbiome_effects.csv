@@ -1,0 +1,239 @@
+food_id,microorganism,organism_type,effect_direction,effect_magnitude,evidence_strength,mechanism,raw_modifier,cooked_modifier
+yogurt_plain,Lactobacillus acidophilus,bacteria_beneficial,positive,0.85,strong,Direct probiotic inoculation,1.0,0.0
+yogurt_plain,Lactobacillus rhamnosus,bacteria_beneficial,positive,0.80,strong,Direct probiotic inoculation,1.0,0.0
+yogurt_plain,Bifidobacterium longum,bacteria_beneficial,positive,0.70,strong,Direct probiotic inoculation,1.0,0.0
+yogurt_plain,Bifidobacterium bifidum,bacteria_beneficial,positive,0.72,strong,Direct probiotic inoculation,1.0,0.0
+yogurt_plain,Candida albicans,fungi,negative,0.45,moderate,Competitive exclusion by lactic acid bacteria,1.0,0.0
+yogurt_plain,Clostridium difficile,bacteria_harmful,negative,0.40,moderate,Lactic acid microenvironment inhibits spore germination,1.0,0.0
+kefir,Lactobacillus acidophilus,bacteria_beneficial,positive,0.88,strong,Direct probiotic — higher diversity than yogurt,1.0,0.0
+kefir,Lactobacillus rhamnosus,bacteria_beneficial,positive,0.90,strong,Direct probiotic inoculation,1.0,0.0
+kefir,Bifidobacterium bifidum,bacteria_beneficial,positive,0.78,strong,Direct probiotic inoculation,1.0,0.0
+kefir,Bifidobacterium longum,bacteria_beneficial,positive,0.75,strong,Direct probiotic inoculation,1.0,0.0
+kefir,Saccharomyces cerevisiae,fungi,positive,0.72,strong,Yeast component of SCOBY culture in kefir,1.0,0.0
+kefir,Candida albicans,fungi,negative,0.60,strong,Competitive exclusion by Saccharomyces & Lactobacillus,1.0,0.0
+kefir,Clostridium difficile,bacteria_harmful,negative,0.55,moderate,Bacteriocins produced by kefir flora,1.0,0.0
+kefir,Fusobacterium nucleatum,bacteria_harmful,negative,0.45,moderate,Lactic acid inhibition,1.0,0.0
+kimchi,Lactobacillus plantarum,bacteria_beneficial,positive,0.92,strong,Dominant species in kimchi fermentation,1.0,0.0
+kimchi,Leuconostoc mesenteroides,bacteria_beneficial,positive,0.85,strong,Early-stage kimchi fermentation species,1.0,0.0
+kimchi,Bifidobacterium longum,bacteria_beneficial,positive,0.60,moderate,Prebiotic cabbage fibres support Bifidobacterium,1.0,0.0
+kimchi,Akkermansia muciniphila,bacteria_beneficial,positive,0.55,moderate,Fermented polyphenols and capsaicin support mucin production,1.0,0.0
+kimchi,Clostridium difficile,bacteria_harmful,negative,0.65,moderate,Competitive exclusion + lactic acid barrier,1.0,0.0
+kimchi,Fusobacterium nucleatum,bacteria_harmful,negative,0.50,moderate,Antimicrobial peptides from fermentation,1.0,0.0
+sauerkraut,Lactobacillus plantarum,bacteria_beneficial,positive,0.88,strong,Dominant fermentation species,1.0,0.0
+sauerkraut,Leuconostoc mesenteroides,bacteria_beneficial,positive,0.82,strong,Heterofermentative lactic acid bacteria,1.0,0.0
+sauerkraut,Bifidobacterium longum,bacteria_beneficial,positive,0.55,moderate,Cabbage prebiotic fibre supports Bifidobacterium,1.0,0.0
+sauerkraut,Clostridium difficile,bacteria_harmful,negative,0.55,moderate,Acidic pH and bacteriocins,1.0,0.0
+miso,Lactobacillus plantarum,bacteria_beneficial,positive,0.70,moderate,Fermented soybean bacteria survive passage,1.0,0.8
+miso,Bifidobacterium longum,bacteria_beneficial,positive,0.60,moderate,Prebiotic oligosaccharides in soy,1.0,0.8
+miso,Akkermansia muciniphila,bacteria_beneficial,positive,0.55,moderate,Isoflavone metabolites support Akkermansia,1.0,0.8
+tempeh,Lactobacillus spp.,bacteria_beneficial,positive,0.70,moderate,Rhizopus oligosporus fermentation + lactic acid bacteria,1.0,0.0
+tempeh,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Soy oligosaccharides — GOS substrate,1.0,0.0
+tempeh,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Soy dietary fibre fermentation,1.0,0.5
+kombucha,Saccharomyces cerevisiae,fungi,positive,0.80,strong,Yeast component of SCOBY directly inoculates,1.0,0.0
+kombucha,Lactobacillus plantarum,bacteria_beneficial,positive,0.65,moderate,Bacterial component of SCOBY,1.0,0.0
+kombucha,Bifidobacterium longum,bacteria_beneficial,positive,0.45,weak,Indirect; organic acids modulate pH,1.0,0.0
+kombucha,Candida albicans,fungi,negative,0.50,moderate,Competitive exclusion by Saccharomyces,1.0,0.0
+sourdough_bread,Lactobacillus plantarum,bacteria_beneficial,positive,0.65,moderate,Residual lactobacilli survive baking process partially,1.0,0.5
+sourdough_bread,Bifidobacterium longum,bacteria_beneficial,positive,0.50,moderate,Resistant starch and lower GI versus white bread,1.0,0.5
+sourdough_bread,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.50,moderate,Whole grain fibre substrate,1.0,0.5
+aged_cheese,Lactobacillus acidophilus,bacteria_beneficial,positive,0.65,moderate,Live cultures in aged varieties,1.0,0.3
+aged_cheese,Bifidobacterium bifidum,bacteria_beneficial,positive,0.55,moderate,Probiotic strains in aged cheese,1.0,0.3
+aged_cheese,Candida albicans,fungi,positive,0.20,weak,High saturated fat slightly permissive,1.0,0.3
+garlic_raw,Bifidobacterium longum,bacteria_beneficial,positive,0.75,strong,Fructooligosaccharides (FOS) selective substrate,1.2,0.8
+garlic_raw,Bifidobacterium bifidum,bacteria_beneficial,positive,0.72,strong,FOS bifidogenic effect,1.2,0.8
+garlic_raw,Lactobacillus acidophilus,bacteria_beneficial,positive,0.65,strong,Prebiotic FOS supports Lactobacillus growth,1.2,0.8
+garlic_raw,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.70,moderate,Prebiotic substrate; anti-inflammatory synergy,1.2,0.8
+garlic_raw,Akkermansia muciniphila,bacteria_beneficial,positive,0.60,moderate,Polyphenol alliin metabolites support Akkermansia,1.2,0.8
+garlic_raw,Candida albicans,fungi,negative,0.80,strong,Allicin directly inhibits Candida cell wall synthesis,1.3,0.5
+garlic_raw,Clostridium difficile,bacteria_harmful,negative,0.72,strong,Allicin antimicrobial disrupts C. diff spore germination,1.3,0.5
+garlic_raw,Fusobacterium nucleatum,bacteria_harmful,negative,0.65,moderate,Allicin broad-spectrum antimicrobial effect,1.3,0.5
+garlic_raw,Aspergillus niger,fungi,negative,0.55,moderate,Allicin antifungal — well documented,1.3,0.5
+garlic_cooked,Bifidobacterium longum,bacteria_beneficial,positive,0.60,strong,FOS partially retained after cooking,1.0,1.0
+garlic_cooked,Lactobacillus acidophilus,bacteria_beneficial,positive,0.52,moderate,Residual FOS prebiotic effect,1.0,1.0
+garlic_cooked,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.55,moderate,Prebiotic substrate retained,1.0,1.0
+garlic_cooked,Candida albicans,fungi,negative,0.50,moderate,Residual organosulfur compounds,1.0,1.0
+garlic_cooked,Clostridium difficile,bacteria_harmful,negative,0.45,moderate,Reduced allicin but still inhibitory,1.0,1.0
+onion_raw,Bifidobacterium longum,bacteria_beneficial,positive,0.72,strong,FOS and inulin selective for Bifidobacterium,1.2,0.8
+onion_raw,Bifidobacterium bifidum,bacteria_beneficial,positive,0.70,strong,FOS bifidogenic substrate,1.2,0.8
+onion_raw,Lactobacillus plantarum,bacteria_beneficial,positive,0.60,moderate,Quercetin and polyphenols support Lactobacillus,1.2,0.8
+onion_raw,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.65,moderate,FOS fermentation → butyrate,1.2,0.8
+onion_raw,Akkermansia muciniphila,bacteria_beneficial,positive,0.55,moderate,Quercetin supports Akkermansia,1.2,0.8
+onion_raw,Candida albicans,fungi,negative,0.55,moderate,Organosulfur compounds inhibit Candida,1.2,0.8
+leeks,Bifidobacterium longum,bacteria_beneficial,positive,0.68,strong,FOS and inulin substrate,1.1,0.8
+leeks,Bifidobacterium bifidum,bacteria_beneficial,positive,0.65,strong,FOS bifidogenic,1.1,0.8
+leeks,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Prebiotic fermentation,1.1,0.8
+asparagus,Bifidobacterium longum,bacteria_beneficial,positive,0.75,strong,Inulin-type fructans — direct substrate,1.2,0.7
+asparagus,Bifidobacterium bifidum,bacteria_beneficial,positive,0.72,strong,FOS selective bifidogenic effect,1.2,0.7
+asparagus,Lactobacillus acidophilus,bacteria_beneficial,positive,0.60,moderate,Prebiotic FOS support,1.2,0.7
+asparagus,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.62,moderate,Fermentable fibre → butyrate,1.2,0.7
+jerusalem_artichoke,Bifidobacterium longum,bacteria_beneficial,positive,0.92,strong,Highest FOS/inulin content of any food,1.2,0.6
+jerusalem_artichoke,Bifidobacterium bifidum,bacteria_beneficial,positive,0.90,strong,Inulin selective for bifidobacteria,1.2,0.6
+jerusalem_artichoke,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.82,strong,Inulin fermentation butyrate production,1.2,0.6
+jerusalem_artichoke,Roseburia intestinalis,bacteria_beneficial,positive,0.78,strong,Inulin fermentation — Roseburia is key inulin degrader,1.2,0.6
+jerusalem_artichoke,Ruminococcus bromii,bacteria_beneficial,positive,0.72,strong,Complex carbohydrate degrader,1.2,0.6
+chicory_root,Bifidobacterium longum,bacteria_beneficial,positive,0.95,strong,Pure inulin source — clinical trials confirm bifidogenesis,1.1,0.5
+chicory_root,Bifidobacterium bifidum,bacteria_beneficial,positive,0.92,strong,Inulin bifidogenesis — gold-standard prebiotic,1.1,0.5
+chicory_root,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.85,strong,Inulin → butyrate via cross-feeding,1.1,0.5
+chicory_root,Roseburia intestinalis,bacteria_beneficial,positive,0.80,strong,Key inulin and fructan degrader,1.1,0.5
+chicory_root,Ruminococcus bromii,bacteria_beneficial,positive,0.78,strong,Resistant starch and complex carb degrader,1.1,0.5
+dandelion_greens,Bifidobacterium longum,bacteria_beneficial,positive,0.68,moderate,Inulin content + polyphenols,1.2,0.8
+dandelion_greens,Akkermansia muciniphila,bacteria_beneficial,positive,0.65,moderate,High polyphenol content supports Akkermansia,1.2,0.8
+dandelion_greens,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Prebiotic fibre fermentation,1.2,0.8
+banana_green,Ruminococcus bromii,bacteria_beneficial,positive,0.88,strong,Resistant starch RS2 primary substrate for Ruminococcus,1.2,0.5
+banana_green,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.72,strong,RS2 → butyrate production,1.2,0.5
+banana_green,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,FOS + RS2 synergistic prebiotic,1.2,0.5
+banana_green,Roseburia intestinalis,bacteria_beneficial,positive,0.68,strong,Resistant starch fermentation,1.2,0.5
+banana_ripe,Bifidobacterium longum,bacteria_beneficial,positive,0.50,moderate,FOS still present in ripe banana,1.0,0.9
+banana_ripe,Lactobacillus plantarum,bacteria_beneficial,positive,0.45,moderate,Moderate prebiotic effect,1.0,0.9
+banana_ripe,Candida albicans,fungi,positive,0.35,weak,Higher sugar content slightly promotes Candida,1.0,0.9
+oats,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.78,strong,Beta-glucan fermentation → butyrate,1.1,1.0
+oats,Roseburia intestinalis,bacteria_beneficial,positive,0.72,strong,Beta-glucan and arabinoxylan substrate,1.1,1.0
+oats,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Beta-glucan selective substrate,1.1,1.0
+oats,Ruminococcus bromii,bacteria_beneficial,positive,0.80,strong,Resistant starch and beta-glucan degrader,1.1,1.0
+oats,Blautia obeum,bacteria_beneficial,positive,0.55,moderate,Beta-glucan fermentation cross-feeding,1.1,1.0
+barley,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.80,strong,Highest beta-glucan of cereals → butyrate,1.1,1.0
+barley,Roseburia intestinalis,bacteria_beneficial,positive,0.75,strong,Beta-glucan substrate — Roseburia key degrader,1.1,1.0
+barley,Ruminococcus bromii,bacteria_beneficial,positive,0.78,strong,Complex carbohydrate degradation,1.1,1.0
+barley,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Beta-glucan selective substrate,1.1,1.0
+whole_wheat_bread,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Arabinoxylan fibre → butyrate,1.0,1.0
+whole_wheat_bread,Bifidobacterium longum,bacteria_beneficial,positive,0.55,moderate,Arabinoxylan bifidogenic effect,1.0,1.0
+whole_wheat_bread,Roseburia intestinalis,bacteria_beneficial,positive,0.58,moderate,Whole grain fibre fermentation,1.0,1.0
+lentils,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.72,strong,Resistant starch RS3 + protein fibre → butyrate,1.0,1.0
+lentils,Roseburia intestinalis,bacteria_beneficial,positive,0.68,strong,Legume fermentable fibre,1.0,1.0
+lentils,Ruminococcus bromii,bacteria_beneficial,positive,0.75,strong,Resistant starch key substrate,1.0,1.0
+lentils,Bifidobacterium longum,bacteria_beneficial,positive,0.62,moderate,GOS and resistant starch bifidogenic,1.0,1.0
+lentils,Blautia obeum,bacteria_beneficial,positive,0.55,moderate,Cross-feeding from starch degradation,1.0,1.0
+lentils,Bacteroides thetaiotaomicron,bacteria_beneficial,positive,0.60,moderate,Polysaccharide specialist — legume substrate,1.0,1.0
+chickpeas,Bifidobacterium longum,bacteria_beneficial,positive,0.68,strong,GOS (galacto-oligosaccharides) bifidogenic,1.0,1.0
+chickpeas,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.65,strong,Chickpea fibre → butyrate,1.0,1.0
+chickpeas,Ruminococcus bromii,bacteria_beneficial,positive,0.70,strong,Resistant starch degrader,1.0,1.0
+chickpeas,Roseburia intestinalis,bacteria_beneficial,positive,0.62,moderate,Fermentable legume fibre,1.0,1.0
+black_beans,Bifidobacterium longum,bacteria_beneficial,positive,0.70,strong,GOS + anthocyanin polyphenols → bifidogenic,1.0,1.0
+black_beans,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.68,strong,High fibre butyrate precursor,1.0,1.0
+black_beans,Akkermansia muciniphila,bacteria_beneficial,positive,0.60,moderate,Anthocyanin polyphenols support Akkermansia,1.0,1.0
+black_beans,Ruminococcus bromii,bacteria_beneficial,positive,0.72,strong,Resistant starch,1.0,1.0
+broccoli,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.62,moderate,Fibre fermentation → butyrate,1.2,0.9
+broccoli,Bifidobacterium longum,bacteria_beneficial,positive,0.58,moderate,Glucosinolate metabolites; moderate prebiotic,1.2,0.9
+broccoli,Akkermansia muciniphila,bacteria_beneficial,positive,0.60,moderate,Sulforaphane supports gut lining and Akkermansia,1.2,0.9
+broccoli,Clostridium difficile,bacteria_harmful,negative,0.40,weak,Sulforaphane modest antimicrobial,1.2,0.9
+blueberries,Akkermansia muciniphila,bacteria_beneficial,positive,0.78,strong,Polyphenols and pterostilbene strongly support Akkermansia,1.2,1.0
+blueberries,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Polyphenol bifidogenic effect,1.2,1.0
+blueberries,Lactobacillus plantarum,bacteria_beneficial,positive,0.60,moderate,Anthocyanin metabolites support Lactobacillus,1.2,1.0
+blueberries,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Anti-inflammatory polyphenols + modest fibre,1.2,1.0
+blueberries,Fusobacterium nucleatum,bacteria_harmful,negative,0.50,moderate,Anthocyanins inhibit F. nucleatum growth,1.2,1.0
+strawberries,Akkermansia muciniphila,bacteria_beneficial,positive,0.72,strong,Ellagic acid → urolithin A supports Akkermansia,1.2,1.0
+strawberries,Bifidobacterium longum,bacteria_beneficial,positive,0.58,moderate,Ellagitannin bifidogenic prebiotic effect,1.2,1.0
+strawberries,Lactobacillus plantarum,bacteria_beneficial,positive,0.55,moderate,Polyphenol metabolites support Lactobacillus,1.2,1.0
+pomegranate,Akkermansia muciniphila,bacteria_beneficial,positive,0.85,strong,Ellagitannins → urolithin A — strongest Akkermansia substrate,1.2,1.0
+pomegranate,Bifidobacterium longum,bacteria_beneficial,positive,0.68,moderate,Ellagitannin bifidogenic effect,1.2,1.0
+pomegranate,Lactobacillus plantarum,bacteria_beneficial,positive,0.62,moderate,Polyphenol metabolite support,1.2,1.0
+pomegranate,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Anti-inflammatory polyphenol environment,1.2,1.0
+pomegranate,Candida albicans,fungi,negative,0.55,moderate,Punicalagins have antifungal activity,1.2,1.0
+dark_chocolate,Akkermansia muciniphila,bacteria_beneficial,positive,0.72,strong,Flavanols and theobromine support Akkermansia,1.0,1.0
+dark_chocolate,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Cocoa polyphenols bifidogenic,1.0,1.0
+dark_chocolate,Lactobacillus plantarum,bacteria_beneficial,positive,0.62,moderate,Phenolic metabolites support Lactobacillus,1.0,1.0
+dark_chocolate,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.58,moderate,Anti-inflammatory flavanol environment,1.0,1.0
+dark_chocolate,Clostridium difficile,bacteria_harmful,negative,0.40,weak,Flavonoids modest antimicrobial,1.0,1.0
+green_tea,Akkermansia muciniphila,bacteria_beneficial,positive,0.78,strong,EGCG (epigallocatechin gallate) — strongest single tea compound for Akkermansia,1.2,0.9
+green_tea,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Catechin bifidogenic prebiotic effect,1.2,0.9
+green_tea,Lactobacillus plantarum,bacteria_beneficial,positive,0.62,moderate,Green tea polyphenols support Lactobacillus,1.2,0.9
+green_tea,Candida albicans,fungi,negative,0.62,moderate,EGCG directly inhibits Candida biofilm formation,1.2,0.9
+green_tea,Clostridium difficile,bacteria_harmful,negative,0.52,moderate,Catechins inhibit C. diff spore germination,1.2,0.9
+green_tea,Fusobacterium nucleatum,bacteria_harmful,negative,0.48,moderate,Polyphenol antimicrobial effect,1.2,0.9
+red_wine,Akkermansia muciniphila,bacteria_beneficial,positive,0.65,moderate,Resveratrol and polyphenols support Akkermansia,1.0,0.0
+red_wine,Bifidobacterium longum,bacteria_beneficial,positive,0.55,moderate,Polyphenol bifidogenic effect,1.0,0.0
+red_wine,Lactobacillus plantarum,bacteria_beneficial,positive,0.50,moderate,Polyphenol metabolites support Lactobacillus,1.0,0.0
+red_wine,Clostridium difficile,bacteria_harmful,negative,0.42,weak,Alcohol + polyphenols moderate inhibition,1.0,0.0
+coffee_black,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Chlorogenic acids bifidogenic prebiotic effect,1.0,0.0
+coffee_black,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.58,moderate,Chlorogenic acid anti-inflammatory environment,1.0,0.0
+coffee_black,Akkermansia muciniphila,bacteria_beneficial,positive,0.62,moderate,Polyphenol support for Akkermansia,1.0,0.0
+coffee_black,Candida albicans,fungi,negative,0.40,weak,Caffeine and chlorogenic acids modest antifungal,1.0,0.0
+apple,Akkermansia muciniphila,bacteria_beneficial,positive,0.65,moderate,Quercetin and pectin support Akkermansia and gut lining,1.2,0.9
+apple,Bifidobacterium longum,bacteria_beneficial,positive,0.60,moderate,Pectin (soluble fibre) bifidogenic,1.2,0.9
+apple,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.58,moderate,Pectin fermentation → butyrate,1.2,0.9
+apple,Bacteroides thetaiotaomicron,bacteria_beneficial,positive,0.55,moderate,Pectin specialist degrader,1.2,0.9
+walnuts,Akkermansia muciniphila,bacteria_beneficial,positive,0.68,strong,Ellagitannins → urolithin A — urolithin pathway activates Akkermansia,1.0,0.9
+walnuts,Bifidobacterium longum,bacteria_beneficial,positive,0.62,moderate,Ellagitannin bifidogenic effect + fibre,1.0,0.9
+walnuts,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.58,moderate,Walnut fibre fermentation → butyrate,1.0,0.9
+walnuts,Clostridium difficile,bacteria_harmful,negative,0.45,moderate,Ellagitannin polyphenols inhibit C. diff,1.0,0.9
+almonds,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.62,moderate,High fibre content → butyrate,1.0,0.9
+almonds,Bifidobacterium longum,bacteria_beneficial,positive,0.58,moderate,Almond fibre prebiotic effect,1.0,0.9
+almonds,Akkermansia muciniphila,bacteria_beneficial,positive,0.55,moderate,Polyphenol content supports Akkermansia,1.0,0.9
+almonds,Roseburia intestinalis,bacteria_beneficial,positive,0.52,moderate,Fibre fermentation,1.0,0.9
+white_sugar,Candida albicans,fungi,positive,0.88,strong,Glucose directly fuels Candida virulence and biofilm,1.0,1.0
+white_sugar,Clostridium difficile,bacteria_harmful,positive,0.62,moderate,Dysbiosis promotion via glucose fermentation by pathogens,1.0,1.0
+white_sugar,Fusobacterium nucleatum,bacteria_harmful,positive,0.58,moderate,Dysbiosis promotional effect,1.0,1.0
+white_sugar,Faecalibacterium prausnitzii,bacteria_beneficial,negative,0.72,strong,Dysbiosis from sugar reduces butyrate producers,1.0,1.0
+white_sugar,Akkermansia muciniphila,bacteria_beneficial,negative,0.68,strong,High sugar reduces mucin layer and Akkermansia,1.0,1.0
+white_sugar,Bifidobacterium longum,bacteria_beneficial,negative,0.62,moderate,Sugar-induced dysbiosis reduces Bifidobacterium,1.0,1.0
+white_sugar,Malassezia restricta,fungi,positive,0.45,moderate,Dysbiosis indirectly promotes opportunistic fungi,1.0,1.0
+white_bread,Candida albicans,fungi,positive,0.55,moderate,Refined carbs feed Candida — similar to sugar mechanism,1.0,1.0
+white_bread,Faecalibacterium prausnitzii,bacteria_beneficial,negative,0.50,moderate,Low fibre; high GI reduces butyrate producers,1.0,1.0
+white_bread,Bifidobacterium longum,bacteria_beneficial,negative,0.45,moderate,Low prebiotic content; additives may impair colonisation,1.0,1.0
+processed_meat,Fusobacterium nucleatum,bacteria_harmful,positive,0.72,strong,Nitrates and haem iron strongly promote F. nucleatum — colorectal cancer risk,1.0,1.0
+processed_meat,Bacteroides fragilis (ETBF),bacteria_harmful,positive,0.65,moderate,Dysbiosis from saturated fat and nitrates,1.0,1.0
+processed_meat,Clostridium difficile,bacteria_harmful,positive,0.52,moderate,Dysbiosis promotion; reduced microbial competition,1.0,1.0
+processed_meat,Faecalibacterium prausnitzii,bacteria_beneficial,negative,0.68,strong,Saturated fat and processed food strongly reduces F. prausnitzii,1.0,1.0
+processed_meat,Akkermansia muciniphila,bacteria_beneficial,negative,0.62,strong,Processed food disrupts mucin layer and Akkermansia,1.0,1.0
+processed_meat,Lactobacillus plantarum,bacteria_beneficial,negative,0.55,moderate,Nitrates inhibit Lactobacillus growth,1.0,1.0
+processed_meat,Toxoplasma gondii (risk),parasite,positive,0.55,moderate,Contamination risk if underprocessed,0.5,1.0
+red_meat,Fusobacterium nucleatum,bacteria_harmful,positive,0.62,moderate,Haem iron and saturated fat promote F. nucleatum,0.8,0.7
+red_meat,Bacteroides fragilis (ETBF),bacteria_harmful,positive,0.55,moderate,High-protein / high-fat diet promotes Bacteroides fragilis ETBF,0.8,0.7
+red_meat,Faecalibacterium prausnitzii,bacteria_beneficial,negative,0.58,moderate,Saturated fat reduces butyrate-producing bacteria,0.8,0.7
+red_meat,Toxoplasma gondii (risk),parasite,positive,0.72,strong,Raw/undercooked beef is primary Toxoplasma transmission route,1.5,0.2
+red_meat,Escherichia coli (pathogenic),bacteria_harmful,positive,0.55,moderate,Contamination risk in raw/undercooked minced beef,1.5,0.3
+chicken,Faecalibacterium prausnitzii,bacteria_beneficial,negative,0.25,weak,Modest negative effect from animal protein,1.0,0.8
+chicken,Escherichia coli (pathogenic),bacteria_harmful,positive,0.60,moderate,Campylobacter/E. coli contamination risk if undercooked,1.5,0.1
+salmon,Akkermansia muciniphila,bacteria_beneficial,positive,0.62,moderate,Omega-3 DHA/EPA anti-inflammatory supports gut lining,1.0,1.0
+salmon,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.58,moderate,Anti-inflammatory omega-3 supports F. prausnitzii,1.0,1.0
+salmon,Clostridium difficile,bacteria_harmful,negative,0.42,weak,Anti-inflammatory environment reduces C. diff risk,1.0,1.0
+sardines,Akkermansia muciniphila,bacteria_beneficial,positive,0.60,moderate,Omega-3 anti-inflammatory — similar to salmon,1.0,1.0
+sardines,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.55,moderate,Anti-inflammatory omega-3,1.0,1.0
+mushrooms,Bifidobacterium longum,bacteria_beneficial,positive,0.62,moderate,"Beta-1,3/1,6-glucan immunomodulatory + prebiotic",1.1,0.9
+mushrooms,Lactobacillus plantarum,bacteria_beneficial,positive,0.58,moderate,Beta-glucan prebiotic substrate,1.1,0.9
+mushrooms,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Beta-glucan fermentation → butyrate,1.1,0.9
+mushrooms,Aspergillus niger,fungi,positive,0.20,weak,Surface mould risk if mushrooms are old/mouldy,1.2,0.1
+olive_oil,Akkermansia muciniphila,bacteria_beneficial,positive,0.65,moderate,Oleocanthal + hydroxytyrosol support Akkermansia,1.0,1.0
+olive_oil,Bifidobacterium longum,bacteria_beneficial,positive,0.55,moderate,Polyphenol bifidogenic effect,1.0,1.0
+olive_oil,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.52,moderate,Anti-inflammatory oleic acid supports F. prausnitzii,1.0,1.0
+olive_oil,Clostridium difficile,bacteria_harmful,negative,0.38,weak,Oleic acid modest antimicrobial effect,1.0,1.0
+avocado,Akkermansia muciniphila,bacteria_beneficial,positive,0.62,moderate,Soluble fibre + oleic acid support gut lining,1.0,1.0
+avocado,Bifidobacterium longum,bacteria_beneficial,positive,0.58,moderate,Soluble fibre prebiotic effect,1.0,1.0
+avocado,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.55,moderate,Fibre fermentation → butyrate,1.0,1.0
+tofu,Bifidobacterium longum,bacteria_beneficial,positive,0.58,moderate,Soy oligosaccharides (GOS) bifidogenic,1.0,1.0
+tofu,Akkermansia muciniphila,bacteria_beneficial,positive,0.52,moderate,Soy isoflavone metabolites (equol) support Akkermansia,1.0,1.0
+flaxseeds,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.72,strong,Very high fibre → butyrate; lignan polyphenols,1.1,1.0
+flaxseeds,Roseburia intestinalis,bacteria_beneficial,positive,0.68,strong,Mucilaginous fibre fermentation,1.1,1.0
+flaxseeds,Bifidobacterium longum,bacteria_beneficial,positive,0.62,moderate,Lignan bifidogenic effect,1.1,1.0
+flaxseeds,Akkermansia muciniphila,bacteria_beneficial,positive,0.65,moderate,Lignan polyphenols + omega-3 ALA support Akkermansia,1.1,1.0
+chia_seeds,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.75,strong,Highest fibre of any seed → butyrate,1.1,1.0
+chia_seeds,Roseburia intestinalis,bacteria_beneficial,positive,0.70,strong,Mucilaginous fibre — excellent substrate,1.1,1.0
+chia_seeds,Bifidobacterium longum,bacteria_beneficial,positive,0.65,moderate,Gel-forming fibre prebiotic effect,1.1,1.0
+chia_seeds,Ruminococcus bromii,bacteria_beneficial,positive,0.72,strong,Complex carbohydrate degrader,1.1,1.0
+artificial_sweeteners,Akkermansia muciniphila,bacteria_beneficial,negative,0.78,strong,Suez et al. 2022 — sweeteners reduce Akkermansia,1.0,1.0
+artificial_sweeteners,Bifidobacterium longum,bacteria_beneficial,negative,0.72,strong,Sweetener-induced dysbiosis — Suez et al. 2022,1.0,1.0
+artificial_sweeteners,Lactobacillus rhamnosus,bacteria_beneficial,negative,0.68,strong,Sweetener disruption of Lactobacillus — Suez 2022,1.0,1.0
+artificial_sweeteners,Faecalibacterium prausnitzii,bacteria_beneficial,negative,0.65,strong,Dysbiosis from sweetener metabolite production,1.0,1.0
+artificial_sweeteners,Clostridium difficile,bacteria_harmful,positive,0.60,moderate,Dysbiosis creates ecological niche for C. diff,1.0,1.0
+artificial_sweeteners,Candida albicans,fungi,positive,0.55,moderate,Dysbiosis indirectly promotes Candida,1.0,1.0
+fermented_pickles,Lactobacillus plantarum,bacteria_beneficial,positive,0.78,strong,Lacto-fermented pickles direct Lactobacillus inoculation,1.0,0.0
+fermented_pickles,Leuconostoc mesenteroides,bacteria_beneficial,positive,0.72,strong,Fermentation species in pickles,1.0,0.0
+fermented_pickles,Bifidobacterium longum,bacteria_beneficial,positive,0.50,moderate,Prebiotic from cucumber/brine,1.0,0.0
+sweet_potato,Ruminococcus bromii,bacteria_beneficial,positive,0.68,strong,Resistant starch (especially cooled) → RS3,1.0,1.0
+sweet_potato,Bifidobacterium longum,bacteria_beneficial,positive,0.60,moderate,Fibre + beta-carotene antioxidant environment,1.0,1.0
+sweet_potato,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.62,moderate,Resistant starch fermentation → butyrate,1.0,1.0
+carrots,Bifidobacterium longum,bacteria_beneficial,positive,0.55,moderate,Pectin + falcarinol prebiotic effect,1.2,0.9
+carrots,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.50,moderate,Fibre fermentation,1.2,0.9
+carrots,Akkermansia muciniphila,bacteria_beneficial,positive,0.48,weak,Carotenoid metabolites modest support,1.2,0.9
+spinach,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.58,moderate,Dietary fibre → butyrate,1.2,0.9
+spinach,Akkermansia muciniphila,bacteria_beneficial,positive,0.60,moderate,Polyphenols (nitrate also supports gut lining),1.2,0.9
+spinach,Bifidobacterium longum,bacteria_beneficial,positive,0.52,moderate,Moderate prebiotic effect,1.2,0.9
+kale,Akkermansia muciniphila,bacteria_beneficial,positive,0.65,moderate,Glucosinolate metabolites + polyphenols,1.2,0.9
+kale,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.60,moderate,Fibre fermentation,1.2,0.9
+kale,Bifidobacterium longum,bacteria_beneficial,positive,0.55,moderate,Moderate prebiotic + polyphenol,1.2,0.9
+bone_broth,Blastocystis hominis,parasite,positive,0.15,weak,No significant protective effect; gelatin only modulates gut lining,1.0,1.0
+eggs,Blautia obeum,bacteria_beneficial,positive,0.30,weak,Choline modestly supports some Firmicutes,1.0,0.8
+eggs,Bacteroides thetaiotaomicron,bacteria_beneficial,positive,0.28,weak,Modest overall neutral-positive effect,1.0,0.8
+tomatoes,Akkermansia muciniphila,bacteria_beneficial,positive,0.52,moderate,Lycopene polyphenol support,1.2,0.9
+tomatoes,Bifidobacterium longum,bacteria_beneficial,positive,0.48,moderate,Moderate prebiotic pectin,1.2,0.9
+tomatoes,Faecalibacterium prausnitzii,bacteria_beneficial,positive,0.45,weak,Anti-inflammatory lycopene environment,1.2,0.9

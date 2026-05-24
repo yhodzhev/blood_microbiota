@@ -1,0 +1,77 @@
+food_id,food_name,category,aliases,fiber_g_per_100g,prebiotic_score,polyphenol_mg_per_100g,is_fermented,probiotic_cfu_per_100g,saturated_fat_g_per_100g,refined_sugar_g_per_100g,additives_score,default_unit,is_ambiguous,ambiguity_key,notes
+yogurt_plain,Yogurt (plain),fermented,"yoghurt,plain yogurt,natural yogurt,greek yogurt,greek yoghurt",0.0,2,5,1,1000000000,2.0,5.0,0,g,0,,Full-fat plain; live cultures
+kefir,Kefir,fermented,"kefir milk,kephir,kefyr",0.0,2,5,1,10000000000,2.0,4.0,0,ml,0,,Fermented milk drink; up to 30 microbial strains
+kimchi,Kimchi,fermented,"kimchi cabbage,baechu kimchi,napa kimchi",2.0,4,100,1,500000000,0.1,2.0,0,g,0,,Traditional Korean fermented vegetable
+sauerkraut,Sauerkraut,fermented,"sauer kraut,fermented cabbage,choucroute",2.0,3,50,1,500000000,0.1,1.0,0,g,0,,Lacto-fermented shredded cabbage
+miso,Miso,fermented,"miso paste,white miso,red miso,shiro miso,aka miso",3.0,4,40,1,10000000,0.2,5.0,1,g,0,,Fermented soybean paste; sodium high
+tempeh,Tempeh,fermented,"tempe,soy tempeh",7.0,5,50,1,100000000,2.0,0.5,0,g,0,,Fermented whole soybeans; complete protein
+kombucha,Kombucha,fermented,"kombucha tea,fermented tea",0.0,2,30,1,1000000,0.0,6.0,0,ml,0,,Symbiotic culture of bacteria and yeast (SCOBY)
+sourdough_bread,Sourdough bread,fermented,"sourdough,sourdough loaf,pain au levain",3.0,3,20,1,0,0.5,2.0,1,g,0,,Lacto-fermented; lower glycaemic index than white bread
+aged_cheese,Aged cheese,fermented,"hard cheese,parmesan,cheddar,gouda,emmental,aged cheddar",0.0,1,10,1,10000000,15.0,0.5,1,g,0,,Contains live cultures depending on type
+garlic_raw,Garlic (raw),prebiotic,"raw garlic,fresh garlic,garlic clove,ajo",2.1,9,200,0,0,0.1,1.0,0,g,0,,Highest prebiotic score; allicin antimicrobial
+garlic_cooked,Garlic (cooked),prebiotic,"cooked garlic,roasted garlic,sauteed garlic,fried garlic",2.1,5,100,0,0,0.1,1.0,0,g,0,,Cooking reduces allicin but retains FOS
+onion_raw,Onion (raw),prebiotic,"raw onion,white onion,yellow onion,red onion,cipolla",2.7,8,250,0,0,0.0,4.2,0,g,0,,Rich in FOS and quercetin
+leeks,Leeks,prebiotic,"leek,poireau,puerro",1.8,7,150,0,0,0.0,3.0,0,g,0,,Allium vegetable; FOS and kaempferol
+asparagus,Asparagus,prebiotic,"asparagus spears,green asparagus,sparanghel",2.1,8,80,0,0,0.0,1.9,0,g,0,,Inulin-type fructans; best raw or lightly cooked
+jerusalem_artichoke,Jerusalem artichoke,prebiotic,"sunchoke,earth apple,topinambur,fartichoke",16.4,10,100,0,0,0.0,3.0,0,g,0,,Highest natural inulin content of any food
+chicory_root,Chicory root,prebiotic,"chicory,cichorium,intybus,endive root",41.6,10,80,0,0,0.0,0.0,0,g,0,,Highest fibre prebiotic; inulin source for supplements
+dandelion_greens,Dandelion greens,prebiotic,"dandelion,taraxacum,diente de leon,pissenlit",3.5,7,400,0,0,0.7,0.7,0,g,0,,Inulin + polyphenols; bitter taste
+banana_green,Banana (green/unripe),prebiotic,"green banana,unripe banana,plantain (unripe)",2.6,8,50,0,0,0.1,12.0,0,g,0,,High resistant starch RS2; drops with ripening
+banana_ripe,Banana (ripe),fruit,"banana,ripe banana,yellow banana,platano",2.6,4,60,0,0,0.1,15.0,0,g,0,,RS2 decreases; still prebiotic FOS present
+oats,Oats,grain,"porridge oats,rolled oats,oatmeal,avena,haferflocken",10.6,7,60,0,0,1.0,1.0,0,g,0,,Beta-glucan strong butyrate-producer substrate
+barley,Barley,grain,"pearl barley,barley grain,orge,cebada",17.3,6,100,0,0,0.3,0.8,0,g,0,,Highest beta-glucan of cereals; whole grain
+whole_wheat_bread,Whole wheat bread,grain,"wholegrain bread,wholemeal bread,brown bread,vollkornbrot",7.0,4,60,0,0,0.7,3.0,2,g,0,,Arabinoxylan and beta-glucan; check additives
+brown_rice,Brown rice,grain,"brown rice,wholegrain rice,arroz integral,brauner reis",1.8,2,10,0,0,0.2,0.6,0,g,0,,Moderate resistant starch when cooled
+lentils,Lentils,legume,"lentil,red lentils,green lentils,puy lentils,beluga lentils,dal,dhal,masoor,lenticchie",7.9,6,150,0,0,0.1,1.8,0,g,0,,High resistant starch; strong prebiotic effect
+chickpeas,Chickpeas,legume,"garbanzo,garbanzo beans,chick peas,ceci beans,garbanzos,hummus base",7.6,6,100,0,0,0.3,5.0,0,g,0,,Galacto-oligosaccharides (GOS) substrate
+black_beans,Black beans,legume,"black turtle beans,frijoles negros,haricots noirs",8.7,6,200,0,0,0.1,0.6,0,g,0,,High anthocyanin polyphenols + prebiotic fiber
+kidney_beans,Kidney beans,legume,"red kidney beans,haricot rouge,frijoles rojos,rajma",6.4,5,150,0,0,0.1,0.3,0,g,0,,
+white_beans,White beans,legume,"cannellini,navy beans,haricot beans,fasolia",6.3,5,100,0,0,0.1,0.5,0,g,0,,
+broccoli,Broccoli,vegetable,"broccoli florets,brocoli,brokkoli",2.6,3,200,0,0,0.1,1.7,0,g,0,,Sulforaphane; glucosinolates support detox bacteria
+spinach,Spinach,vegetable,"baby spinach,spinaci,epinards,popeye greens",2.2,2,350,0,0,0.1,0.4,0,g,0,,High polyphenol; thylakoids may suppress appetite
+kale,Kale,vegetable,"curly kale,cavolo nero,lacinato kale,tuscan kale",3.6,2,400,0,0,0.1,0.9,0,g,0,,Glucosinolates + vitamin K
+blueberries,Blueberries,fruit,"wild blueberries,bilberries,myrtilles,blaubeeren",2.4,3,560,0,0,0.1,10.0,0,g,0,,Highest ORAC antioxidants; strong Akkermansia substrate
+strawberries,Strawberries,fruit,"fraises,fragole,erdbeeren,fresa",2.0,2,350,0,0,0.0,7.4,0,g,0,,Ellagic acid; supports Akkermansia
+pomegranate,Pomegranate,fruit,"pomegranate seeds,pomegranate arils,grenade,granata,punica",4.0,3,650,0,0,0.1,13.7,0,g,0,,Ellagitannins → urolithin A; strongest Akkermansia signal
+dark_chocolate,Dark chocolate,other,"dark choc,70% chocolate,85% chocolate,90% chocolate,cacao,cocoa",10.9,2,1800,0,0,11.0,24.0,0,g,0,,Min 70% cacao; flavanols support Bifidobacterium
+green_tea,Green tea,beverage,"matcha,sencha,gyokuro,vert tea,te verde",0.0,1,200,0,0,0.0,0.0,0,ml,0,,EGCG catechins; antifungal and prebiotic
+red_wine,Red wine,beverage,"vin rouge,vino rosso,vino tinto",0.0,1,200,1,0,0.0,2.0,0,ml,0,,Moderate intake only; resveratrol + polyphenols
+coffee_black,Coffee (black),beverage,"black coffee,espresso,americano,cafe noir,schwarzer kaffee",0.0,1,400,0,0,0.0,0.0,0,ml,0,,Chlorogenic acids; prebiotic-like effect on Bifidobacterium
+apple,Apple,fruit,"apples,fuji apple,gala apple,granny smith,pomme,mela,apfel",2.4,3,150,0,0,0.0,10.4,0,g,0,,Pectin (soluble fibre) + quercetin
+walnuts,Walnuts,nut,"walnut,noix,noci,walnuss",6.7,2,600,0,0,6.1,2.6,0,g,0,,Ellagitannins → urolithin A; polyphenol density
+almonds,Almonds,nut,"almond,amande,mandorla,mandel",12.5,3,150,0,0,3.7,4.4,0,g,0,,High fibre + prebiotic
+white_sugar,White sugar,processed,"sugar,refined sugar,table sugar,sucre blanc,zucchero bianco",0.0,0,0,0,0,0.0,100.0,0,g,0,,Directly fuels Candida overgrowth
+white_bread,White bread,processed,"white loaf,baguette (refined),pain blanc,pane bianco",2.7,1,10,0,0,0.6,4.0,5,g,0,,High glycaemic; additives variable by brand
+processed_meat,Processed meat,processed,"hot dog,salami,bologna,pepperoni,deli meat,charcuterie,wurst,mortadella,luncheon meat",0.0,0,5,0,0,8.0,2.0,9,g,0,,Nitrates; strongest Fusobacterium nucleatum promoter
+red_meat,Beef / red meat,animal,"beef,steak,mince,ground beef,hamburger,veal,boeuf,manzo,rindfleisch",0.0,0,5,0,0,7.0,0.0,0,g,1,meat_type,Saturated fat negative; Firmicutes/Bacteroidetes shift
+chicken,Chicken,animal,"chicken breast,chicken thigh,pollo,poulet,huehnchen,hen",0.0,0,5,0,0,1.0,0.0,0,g,0,,White meat; relatively neutral microbiome effect
+eggs,Eggs,animal,"egg,oeuf,uovo,ei,huevo",0.0,0,5,0,0,3.1,0.6,0,g,0,,Choline; relatively neutral
+white_rice,White rice,grain,"jasmine rice,basmati rice,riz blanc,riso bianco,weisser reis",0.4,1,5,0,0,0.1,0.6,0,g,0,,Low fibre; moderate glycaemic index
+salmon,Salmon,animal,"salmon fillet,atlantic salmon,wild salmon,smoked salmon,saumon,salmone",0.0,0,5,0,0,3.0,0.0,0,g,0,,Omega-3 DHA/EPA; anti-inflammatory for gut lining
+sardines,Sardines,animal,"tinned sardines,canned sardines,sardina,sardine",0.0,0,5,0,0,2.9,0.0,0,g,0,,Omega-3 + vitamin D
+mushrooms,Mushrooms,vegetable,"button mushrooms,shiitake,oyster mushrooms,portobello,chanterelle,cremini,champignons,funghi",2.0,5,80,0,0,0.1,1.1,0,g,0,,"Beta-glucan (1,3/1,6-glucan); immunomodulatory"
+tomatoes,Tomatoes,vegetable,"tomato,cherry tomato,roma tomato,tomate,pomodoro,tomate",1.2,1,160,0,0,0.0,2.6,0,g,0,,Lycopene + polyphenols; slight prebiotic
+carrots,Carrots,vegetable,"carrot,carottes,carota,zanahoria",2.8,2,80,0,0,0.0,4.7,0,g,0,,Falcarinol + beta-carotene; moderate prebiotic
+sweet_potato,Sweet potato,vegetable,"sweet potato,yam,patate douce,batata,susskartoffel",3.0,3,80,0,0,0.0,5.0,0,g,0,,Resistant starch + beta-carotene
+olive_oil,Olive oil,fat,"extra virgin olive oil,EVOO,olio d'oliva,aceite de oliva,olivenol",0.0,0,200,0,0,13.8,0.0,0,ml,0,,Oleocanthal + hydroxytyrosol; Akkermansia via polyphenols
+avocado,Avocado,fruit,"avocado,avo,aguacate,avocat,avocado toast base",6.7,2,100,0,0,2.9,0.7,0,g,0,,Soluble fibre + oleic acid; prebiotic effect
+tofu,Tofu,legume,"soya tofu,silken tofu,firm tofu,bean curd,doufu",0.3,2,80,0,0,1.0,0.8,0,g,0,,Soy isoflavones → equol by gut bacteria
+soy_milk,Soy milk,beverage,"soya milk,soymilk,lait de soja,soja drink",0.3,2,50,0,0,0.4,5.0,2,ml,0,,Often fortified; isoflavones moderate effect
+flaxseeds,Flaxseeds,seed,"linseed,flax seeds,graines de lin,leinsamen",27.3,3,300,0,0,3.0,1.6,0,g,0,,Alpha-linolenic acid + lignans; mucilaginous prebiotic
+chia_seeds,Chia seeds,seed,"chia,salvia hispanica,graines de chia",34.4,3,200,0,0,3.0,0.0,0,g,0,,Mucilage forms gel; feeds gut microbiome
+artificial_sweeteners,Artificial sweeteners,processed,"aspartame,saccharin,sucralose,stevia (synthetic),acesulfame K,splenda,equal,sweet'n low",0.0,0,0,0,0,0.0,0.0,10,g,0,,Strong dysbiosis signal — Suez et al. 2022
+bone_broth,Bone broth,animal,"broth,stock,beef broth,chicken broth,collagen broth,bouillon",0.0,0,0,0,0,0.7,0.0,0,ml,0,,Gelatin + glycine; gut lining support; minimal microbiome data
+fermented_pickles,Fermented pickles,fermented,"dill pickles,lacto pickles,kosher pickles,gherkins (fermented)",0.9,2,30,1,200000000,0.0,1.0,0,g,0,,Must be lacto-fermented not vinegar-brined
+raw_garlic_honey,Raw garlic honey,fermented,"garlic honey,fermented honey,honey garlic",0.1,7,180,1,5000000,0.0,40.0,0,g,0,,Honey fermented with garlic; unusual but documented
+lemon_juice,Lemon juice,beverage,"lemon,citron,limone,limon juice,lime juice",0.3,1,50,0,0,0.0,2.5,0,ml,0,,Citric acid + hesperidin; modest microbiome signal
+stew,Stew,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,stew_type,AMBIGUOUS — must clarify ingredients
+soup,Soup,mixed,,0.0,0,0,0,0,0.0,0.0,0,ml,1,soup_type,AMBIGUOUS — must clarify ingredients
+salad,Salad,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,salad_type,AMBIGUOUS — must clarify ingredients
+curry,Curry,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,curry_type,AMBIGUOUS — must clarify ingredients
+hot_pot,Hot pot,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,hotpot_type,AMBIGUOUS — must clarify ingredients
+smoothie,Smoothie,mixed,,0.0,0,0,0,0,0.0,0.0,0,ml,1,smoothie_type,AMBIGUOUS — must clarify ingredients
+bread,Bread,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,bread_type,AMBIGUOUS — white vs wholegrain vs sourdough matters greatly
+pasta,Pasta,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,pasta_type,AMBIGUOUS — whole wheat vs refined; sauce type matters
+rice,Rice,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,rice_type,AMBIGUOUS — white vs brown vs wild vs cooled (RS)
+cheese,Cheese,mixed,,0.0,0,0,0,0,0.0,0.0,0,g,1,cheese_type,AMBIGUOUS — aged fermented vs processed slice matters
+milk,Milk,mixed,,0.0,0,0,0,0,0.0,0.0,0,ml,1,milk_type,AMBIGUOUS — cow vs oat vs soy vs almond
