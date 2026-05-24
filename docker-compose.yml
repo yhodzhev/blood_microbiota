@@ -1,0 +1,23 @@
+services:
+
+  # ── Mode 1: standalone Telegram bot (long-polling) ──────────────────────────
+  telegram-bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    command: python bot.py
+    profiles: [telegram]
+
+  # ── Mode 2: OttoKit REST API ─────────────────────────────────────────────────
+  # OttoKit calls POST /analyze/text with the raw Telegram message text.
+  # Expose this server publicly via ngrok (dev) or a VPS / Railway (prod).
+  ottokit-api:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    command: uvicorn api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    profiles: [ottokit]
